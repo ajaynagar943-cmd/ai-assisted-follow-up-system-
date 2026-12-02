@@ -66,7 +66,7 @@ coefficients = pd.Series(
     index=X_train.columns
 )
 print("coefficients : ")
-print(coefficients)
+print(coefficients.to_string())
 
 print("\nodds ratio for scaled coeffficient of reminder_sent : ")
 print(np.exp(coefficients["reminder_sent"]))

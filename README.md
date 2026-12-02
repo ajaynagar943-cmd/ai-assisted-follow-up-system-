@@ -56,9 +56,11 @@ Git & GitHub
         
 ```
 ## Highlights
- Initial setup and data exploration phase.
  - using Path from pathlib to overcome file path issue when running the project on defferent machines.
  - saving a parquet file to preserve datatypes of the dataframe because csv coverts everything to string.
+ - In Task 3.2, odds ratio for scaled coeff. and unscaled coeff. differ because scaled coeff. corresponds to 1 unit change in scaled features while unscaled coeff. corresponds to unit change in original features.
+ -In Task 3.2 , odds ratio for reminder_sent is 0.31, which means that for This Model if we keep other features constant odds for no_show will become 0.31 times (odds will decrease by 69%).
+ - In Task 3.3 without max_depth , Training accuracy is 100% and Test accuracy is 67.17% that clearly indicates over fitting. For max_dept = 3 , Training accuracy is 82.19% and Test accuracy is 77.77% which is slightly above base line accuracy of 75.25%
 
 
 
